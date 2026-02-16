@@ -4,6 +4,13 @@ import Image from "next/image";
 export default function Hero() {
   return (
     <section className="hero">
+      <Image
+        src="/images/code-laptop.jpg"
+        alt=""
+        fill
+        className="hero__bg-img"
+        priority
+      />
       <div className="hero__grid-bg"></div>
       <div className="hero__glow"></div>
       <div className="container hero__content">
@@ -43,16 +50,6 @@ export default function Hero() {
             <strong>12</strong> secteurs d&apos;activité
           </div>
         </div>
-      </div>
-      <div className="hero__visual">
-        <Image
-          src="/images/code-laptop.jpg"
-          alt="Environnement de développement IA"
-          width={560}
-          height={360}
-          className="hero__visual-img"
-          priority
-        />
       </div>
     </section>
   );
