@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <section className="hero">
       <Image
-        src="/images/code-laptop.jpg"
+        src="/x86/images/code-laptop.jpg"
         alt=""
         fill
         className="hero__bg-img"

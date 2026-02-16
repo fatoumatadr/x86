@@ -9,7 +9,7 @@ export default function Footer() {
           <div className="footer__brand">
             <Link href="/" className="logo">
               <Image
-                src="/logo-x86.svg"
+                src="/x86/logo-x86.svg"
                 alt="x84"
                 width={90}
                 height={30}

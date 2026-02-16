@@ -19,7 +19,7 @@ export default function Header() {
       <div className="header__inner">
         <Link href="/" className="logo">
           <Image
-            src="/logo-x86.svg"
+            src="/x86/logo-x86.svg"
             alt="x84"
             width={90}
             height={30}
